@@ -1,0 +1,51 @@
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  line-height: 1.6;
+  background-color: lightpink;
+  color: #333;
+}
+h1, h2, h3 {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.3em;
+}
+
+h1:hover {
+  color: purple;
+}
+
+code {
+  background: #eee;
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+img {
+  max-width: 100%;
+  height: 100%;
+  display: block;
+  margin: 1rem auto;
+}
+
+img.fullscreen {
+  width: 100vw;
+  height: 50vh;
+  object-fit: contain; /* o 'cover' si prefieres llenar toda la ventana */
+}
+
+
+pre code {
+  display: block;
+  padding: 1em;
+  overflow-x: auto;
+}
+a {
+  color: #0366d6;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
